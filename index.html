@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseFit Studio | Membership Plans</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="membership">
+    <header class="site-header">
+      <a class="logo" href="index.html">PulseFit Studio</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="is-active">Membership</a>
+        <a href="blog.html">Blog</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#cta">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Membership plans</p>
+        <h1>Flexible memberships built for every fitness journey.</h1>
+        <p>
+          Pair curated classes, open gym access, and recovery services to stay in
+          flow all season. Choose the tier that mirrors your lifestyle and scale
+          it with premium add-ons any time.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#calculator">Estimate pricing</a>
+          <a class="btn btn-secondary" href="#cta">Talk with a coach</a>
+        </div>
+      </section>
+
+      <section class="section" id="plans">
+        <div class="section-header">
+          <h2>Compare the tiers</h2>
+          <p>
+            Every plan unlocks expert programming, real-time coaching support,
+            and a studio that feels like a second home. Upgrade or pause at any
+            time.
+          </p>
+        </div>
+        <div id="planCards" class="plan-grid" role="list" aria-live="polite"></div>
+      </section>
+
+      <section class="section" id="calculator">
+        <div class="section-header">
+          <h2>Membership pricing calculator</h2>
+          <p>
+            Toggle billing options, layer in coaching add-ons, and select how
+            long you want to train with us. Your estimate refreshes instantly and
+            stays keyboard-friendly for quick comparisons.
+          </p>
+        </div>
+
+        <form id="membershipCalculator" class="calculator-form" aria-describedby="calculatorNote">
+          <p id="calculatorNote" class="sr-only">
+            Use this form to explore membership pricing scenarios with different
+            billing cadences, add-ons, and duration.
+          </p>
+
+          <div class="form-group">
+            <label for="planSelect">Membership tier</label>
+            <select id="planSelect" name="planSelect"></select>
+          </div>
+
+          <fieldset>
+            <legend>Billing frequency</legend>
+            <div class="radio-list">
+              <label>
+                <input type="radio" name="billingFrequency" value="monthly" checked />
+                <span>
+                  <strong>Monthly billing</strong>
+                  <span class="option-description">Flexibility to adjust anytime.</span>
+                </span>
+              </label>
+              <label>
+                <input type="radio" name="billingFrequency" value="annual" />
+                <span>
+                  <strong>Annual billing</strong>
+                  <span class="option-description">Save up to two months on us.</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-group" role="group" aria-labelledby="addonLabel">
+            <span id="addonLabel" class="field-label">Add-ons</span>
+            <div id="addonList" class="checkbox-list"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="monthsRange">Number of months</label>
+            <div class="months-display" id="monthsDisplay" aria-live="polite">6 months</div>
+            <input
+              type="range"
+              id="monthsRange"
+              name="months"
+              min="1"
+              max="12"
+              step="1"
+              value="6"
+            />
+          </div>
+
+          <div class="form-summary" role="status" aria-live="polite">
+            <h3>Estimated total</h3>
+            <p class="total-value" id="totalValue">$0</p>
+            <p class="breakdown" id="breakdownText"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <section class="cta-section" id="cta">
+      <h2>Ready to activate your membership?</h2>
+      <p>
+        Book a complimentary assessment with a PulseFit coach and walk away with
+        a personalized roadmap for your first 8 weeks.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="mailto:hello@pulsefit.studio?subject=Membership%20Consultation">
+          Contact our team
+        </a>
+        <a class="btn btn-secondary" href="tel:+1234567890">Call the studio</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2024 PulseFit Studio · Purpose-built training for modern athletes.</p>
+    </footer>
+
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

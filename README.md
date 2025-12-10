@@ -1,64 +1,198 @@
-<h1 align="center">Hi , I'm Mohamed Elshamy <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=16B6F7&center=true&vCenter=true&random=false&width=435&lines=Software+Engineer;Full+Stack+Developer" alt="Typing SVG" /></a>
+# FitHub - Fitness Platform
 
-<br>
+A modern, responsive fitness platform built with React, Vite, Tailwind CSS, and React Router.
 
-## <img src="https://raw.githubusercontent.com/ashu-guo/ashu-guo/main/assets/wave.gif" width="50px" height="50px"></img> About Me
+## 🎯 Features
 
-<table align="center">
-<tr border="none">
-<td width="50%" align="left">
+- **Responsive Design**: Mobile-first approach with Tailwind CSS
+- **Modern Stack**: React 19 with Vite for fast development
+- **Routing**: Full navigation with React Router v7
+- **Tailwind CSS**: Custom color palette and typography configuration
+- **Reusable Components**: Layout primitives (Button, Card, SectionHeading)
+- **Custom Hooks**: Screen size detection utility
+- **Seeded Data**: JSON data for classes, trainers, testimonials, memberships, and blog posts
 
+## 📁 Project Structure
 
-- 🧑‍💻 I am a **software engineer**.
-- 📆 I have over **three** `years` of experience.
-- 🌐 Working as a **front-end developer** freelancer on **Mostaql**.
-- 💼 Working as a **full stack developer** freelancer on **Upwork** and **Freelancer**.
-- 🔍 Solved over **400 problem-solving challenges** using **C++**.
-- 💡 Proficient in **Data Structures**.
-- ⚛️ As a front end developer, I use `React.js` and have completed many projects with it.
-- 🛠️ I use `Next.js` for full-stack applications and have completed many projects with it.
-- 🌍 For server-side development, I use `Node.js`, `Express.js`, and occasionally `Laravel`.
-- 🗄️ I work with `SQL` databases like **PostgreSQL** and `NoSQL` databases like **MongoDB**.
-- 🚀 I find it easy to learn new technologies quickly and switch between programming languages, libraries, and frameworks with ease.
-- 💬 Ping me about **software**, **development**, **fullstack**, **node**, **react**
-</td>
+```
+src/
+├── components/          # Shared React components
+│   ├── Button.jsx       # Reusable button component with variants
+│   ├── Card.jsx         # Card container with optional hover effect
+│   ├── Layout.jsx       # Main layout with header/footer and navigation
+│   ├── SectionHeading.jsx # Typography component for section titles
+│   └── index.js         # Component exports
+├── pages/              # Page components
+│   ├── Home.jsx         # Landing page with hero and features
+│   ├── About.jsx        # About page with team and testimonials
+│   ├── Classes.jsx      # Classes listing with filtering
+│   ├── Membership.jsx   # Membership plans and FAQs
+│   ├── Contact.jsx      # Contact form and information
+│   ├── Gallery.jsx      # Image gallery of facilities
+│   └── Blog.jsx         # Blog listing page
+├── hooks/              # Custom React hooks
+│   ├── useScreenSize.js # Screen size detection hook
+│   └── index.js         # Hook exports
+├── data/               # Seeded JSON data
+│   ├── classes.json     # Fitness classes data
+│   ├── trainers.json    # Trainer profiles
+│   ├── testimonials.json # Member testimonials
+│   ├── membership.json   # Membership plans
+│   └── blog.json        # Blog posts
+├── App.jsx             # Main app with routing
+├── main.jsx            # React entry point
+└── index.css           # Tailwind CSS with custom config
+```
 
-<td width="50%" align="center">
-  <img align="center" alt="Coding" width="450" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e">
-</td>
-</tr>
-</table>
+## 🚀 Getting Started
 
+### Installation
 
+```bash
+npm install
+```
 
+### Development
 
-### Social media profiles
-<p align="left">
-<a href="https://www.facebook.com/mohamed.alshamy.3150"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="Facebook profile" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/mohamed-elshamy-27314b268/"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="LinkedIn profile" height="30" width="40" /></a>
+```bash
+npm run dev
+```
 
-<a href="mailto:sophymohamed613@gmail.com" >
-    <img align="center" alt="ashu-guo | Gmail" width="35px" src="https://raw.githubusercontent.com/ashu-guo/ashu-guo/master/assets/gmail.svg" />
-  </a> &nbsp;&nbsp;
-</p>
+The app will be available at `http://localhost:5173`
 
+### Build
 
+```bash
+npm run build
+```
 
-<!-- SKILLS -->
-<h2> Skills <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
+Creates an optimized production build in the `dist` folder.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="center"> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Preview Production Build
 
-<div align="center">
+```bash
+npm run preview
+```
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohamed-Sobhy-Elshamy&theme=rose_pine)
+## 🎨 Customization
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Mohamed-Sobhy-Elshamy&theme=dark&hide_border=true&border_radius=10)](https://git.io/streak-stats)
+### Tailwind Configuration
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mohamed-Sobhy-Elshamy&theme=react)
+Customize colors, typography, and container settings in `tailwind.config.js`:
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mohamed-Sobhy-Elshamy&theme=react)
+- **Colors**: Primary (blue), Secondary (slate), Accent (pink)
+- **Typography**: Extended with custom heading styles
+- **Container**: Centered with responsive padding
 
-</div>
+### Components
+
+All components support customization through props:
+
+#### Button Component
+
+```jsx
+<Button 
+  variant="primary|secondary|accent|outline"
+  size="sm|md|lg"
+  className="custom-class"
+>
+  Click Me
+</Button>
+```
+
+#### Card Component
+
+```jsx
+<Card hoverable className="custom-class">
+  Card content
+</Card>
+```
+
+#### SectionHeading Component
+
+```jsx
+<SectionHeading 
+  title="Section Title"
+  subtitle="Optional subtitle"
+  centered={true}
+  className="custom-class"
+/>
+```
+
+## 📱 Responsive Design
+
+The site is fully responsive with breakpoints:
+- **Mobile**: < 768px
+- **Tablet**: 768px - 1024px
+- **Desktop**: ≥ 1024px
+
+Use the `useScreenSize()` hook to detect screen size:
+
+```jsx
+import { useScreenSize } from './hooks';
+
+function MyComponent() {
+  const { isMobile, isTablet, isDesktop } = useScreenSize();
+  // ...
+}
+```
+
+## 🗺️ Routes
+
+- `/` - Home page
+- `/about` - About page with team and testimonials
+- `/classes` - Classes listing with level filtering
+- `/membership` - Membership plans
+- `/contact` - Contact form
+- `/gallery` - Facility gallery
+- `/blog` - Blog articles
+
+## 📦 Dependencies
+
+- **react**: ^19.2.0 - UI library
+- **react-dom**: ^19.2.0 - DOM rendering
+- **react-router-dom**: ^7.10.1 - Client-side routing
+
+## 🛠️ Dev Dependencies
+
+- **vite**: ^7.2.4 - Build tool
+- **tailwindcss**: ^4.1.17 - CSS framework
+- **@tailwindcss/postcss**: ^4.1.17 - Tailwind PostCSS plugin
+- **postcss**: ^8.5.6 - CSS processor
+- **autoprefixer**: ^10.4.22 - Vendor prefixes
+- **eslint**: ^9.39.1 - Code linting
+
+## 🔄 Navigation
+
+The Layout component provides a sticky header with navigation links to all pages and a footer with contact information.
+
+## 📝 Data Structure
+
+### Classes
+- id, name, description, duration, level, schedule, instructor, capacity, enrolled, image
+
+### Trainers
+- id, name, specialization, experience, bio, image, certifications
+
+### Testimonials
+- id, name, role, content, rating, image
+
+### Membership Plans
+- id, name, price, duration, description, features, popular
+
+### Blog Posts
+- id, title, slug, excerpt, content, author, date, category, image, readTime
+
+## 🎯 Next Steps
+
+The project is ready for:
+1. API integration
+2. State management (Redux/Context)
+3. Form submission handling
+4. Authentication
+5. Database integration
+6. Advanced features and animations
+
+## 📄 License
+
+This project is part of FitHub platform.

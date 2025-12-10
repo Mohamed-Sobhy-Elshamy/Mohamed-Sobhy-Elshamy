@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Johnson",
+    "specialization": "Yoga & Flexibility",
+    "experience": "8 years",
+    "bio": "Sarah is a certified yoga instructor with a passion for helping beginners find their inner peace.",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop",
+    "certifications": ["RYT-200", "Yoga Alliance Certified"]
+  },
+  {
+    "id": 2,
+    "name": "Mike Thompson",
+    "specialization": "Strength Training",
+    "experience": "12 years",
+    "bio": "Mike is a personal trainer and strength coach specializing in progressive overload training.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop",
+    "certifications": ["NASM-CPT", "Precision Nutrition Level 1"]
+  },
+  {
+    "id": 3,
+    "name": "Emma Wilson",
+    "specialization": "Pilates",
+    "experience": "6 years",
+    "bio": "Emma combines functional movement with pilates principles for core strength and stability.",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop",
+    "certifications": ["Pilates Mat Certification", "BASI Certified"]
+  },
+  {
+    "id": 4,
+    "name": "James Lee",
+    "specialization": "Boxing & Cardio",
+    "experience": "10 years",
+    "bio": "James brings high-energy boxing training with a focus on cardio fitness and technique.",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=300&h=300&fit=crop",
+    "certifications": ["ACE Certified", "Boxing Coach Certified"]
+  },
+  {
+    "id": 5,
+    "name": "Lisa Chen",
+    "specialization": "Flexibility Training",
+    "experience": "5 years",
+    "bio": "Lisa specializes in mobility and flexibility training for athletes and everyday fitness enthusiasts.",
+    "image": "https://images.unsplash.com/photo-1524863479829-916f039fb331?w=300&h=300&fit=crop",
+    "certifications": ["NASM-CES", "Flexibility Specialist"]
+  }
+]

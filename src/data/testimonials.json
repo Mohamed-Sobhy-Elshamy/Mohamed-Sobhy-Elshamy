@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Rodriguez",
+    "role": "Fitness Enthusiast",
+    "content": "This gym has completely transformed my fitness journey. The trainers are knowledgeable and supportive!",
+    "rating": 5,
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "David Park",
+    "role": "Athlete",
+    "content": "The strength training program helped me achieve my personal best. Highly recommended!",
+    "rating": 5,
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Jennifer Martinez",
+    "role": "Yoga Student",
+    "content": "Sarah's yoga classes have brought so much peace into my life. I love the welcoming community.",
+    "rating": 5,
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Marcus Johnson",
+    "role": "Corporate Professional",
+    "content": "Great facilities and flexible class schedules. Perfect for my busy lifestyle.",
+    "rating": 4,
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Sophie Bennett",
+    "role": "Beginner",
+    "content": "Never thought I'd enjoy fitness this much. The beginner classes are perfect for starting your journey.",
+    "rating": 5,
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Yoga Fundamentals",
+    "description": "Learn the basics of yoga with our comprehensive beginner-friendly class.",
+    "duration": "60 minutes",
+    "level": "Beginner",
+    "schedule": "Monday, Wednesday, Friday - 9:00 AM",
+    "instructor": "Sarah Johnson",
+    "capacity": 20,
+    "enrolled": 15,
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=500&h=300&fit=crop"
+  },
+  {
+    "id": 2,
+    "name": "Advanced Strength Training",
+    "description": "Intensive strength training program for experienced fitness enthusiasts.",
+    "duration": "90 minutes",
+    "level": "Advanced",
+    "schedule": "Tuesday, Thursday - 6:00 PM",
+    "instructor": "Mike Thompson",
+    "capacity": 15,
+    "enrolled": 12,
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=300&fit=crop"
+  },
+  {
+    "id": 3,
+    "name": "Pilates Core",
+    "description": "Build a strong core with our specialized Pilates program.",
+    "duration": "50 minutes",
+    "level": "Intermediate",
+    "schedule": "Monday, Wednesday, Friday - 5:00 PM",
+    "instructor": "Emma Wilson",
+    "capacity": 18,
+    "enrolled": 16,
+    "image": "https://images.unsplash.com/photo-1516959915551-4e2f32936a96?w=500&h=300&fit=crop"
+  },
+  {
+    "id": 4,
+    "name": "Cardio Boxing",
+    "description": "High-energy boxing workout that builds stamina and burns calories.",
+    "duration": "45 minutes",
+    "level": "Intermediate",
+    "schedule": "Tuesday, Thursday, Saturday - 7:00 PM",
+    "instructor": "James Lee",
+    "capacity": 20,
+    "enrolled": 18,
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=300&fit=crop"
+  },
+  {
+    "id": 5,
+    "name": "Flexibility & Stretching",
+    "description": "Improve your range of motion and reduce muscle tension.",
+    "duration": "40 minutes",
+    "level": "Beginner",
+    "schedule": "Saturday - 10:00 AM",
+    "instructor": "Lisa Chen",
+    "capacity": 25,
+    "enrolled": 20,
+    "image": "https://images.unsplash.com/photo-1524863479829-916f039fb331?w=500&h=300&fit=crop"
+  }
+]

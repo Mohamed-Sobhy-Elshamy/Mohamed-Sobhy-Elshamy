@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PulseFit Studio | Blog & Fitness Tips</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="blog">
+    <header class="site-header">
+      <a class="logo" href="index.html">PulseFit Studio</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Membership</a>
+        <a href="blog.html" class="is-active">Blog</a>
+        <a href="index.html#calculator">Calculator</a>
+        <a href="#cta">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">PulseFit journal</p>
+        <h1>Training intel, recovery cues, and nutrition wins.</h1>
+        <p>
+          Dive into weekly articles written by our coaching team covering form
+          tweaks, fueling strategies, mindset resets, and behind-the-scenes gym
+          playbooks.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="index.html#plans">View memberships</a>
+          <a class="btn btn-secondary" href="#articles">Browse articles</a>
+        </div>
+      </section>
+
+      <section class="section" id="articles">
+        <div class="section-header">
+          <h2>Latest fitness & wellness tips</h2>
+          <p>
+            All posts use the same reusable card layout so browsing feels calm
+            and consistent. Tag chips surface focus areas at a glance.
+          </p>
+        </div>
+
+        <div class="filters" id="blogFilters" role="toolbar" aria-label="Filter articles by topic"></div>
+
+        <div id="blogCards" class="blog-grid" role="list" aria-live="polite"></div>
+
+        <div class="load-more-wrapper">
+          <button id="loadMorePosts" type="button" class="btn btn-secondary">
+            Load more articles
+          </button>
+          <p id="paginationNote" class="sr-only" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <section class="cta-section" id="cta">
+      <h2>Bring these tactics to life IRL.</h2>
+      <p>
+        Pair our latest blog inspiration with a guided training consult so we
+        can map content to your personal goals.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="mailto:hello@pulsefit.studio?subject=Blog%20Reader%20Consult">
+          Schedule a consult
+        </a>
+        <a class="btn btn-secondary" href="index.html#calculator">Explore pricing</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2024 PulseFit Studio · Curiosity-first coaching.</p>
+    </footer>
+
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

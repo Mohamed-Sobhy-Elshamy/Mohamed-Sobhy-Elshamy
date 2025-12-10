@@ -62,3 +62,12 @@
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mohamed-Sobhy-Elshamy&theme=react)
 
 </div>
+
+---
+
+## PulseFit Studio demo pages
+
+- `index.html` — Membership plans with tiered pricing cards and the interactive cost calculator.
+- `blog.html` — Fitness tips blog with reusable article cards, tag chips, and load more pagination.
+
+Open the files directly in your browser to explore the responsive layouts.

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "5 Essential Exercises for Beginners",
+    "slug": "5-essential-exercises-beginners",
+    "excerpt": "Learn the foundational exercises that every beginner should master.",
+    "content": "Starting your fitness journey can be overwhelming with so many exercises available. Here are 5 essential exercises that form the foundation for any fitness program.",
+    "author": "Sarah Johnson",
+    "date": "2024-01-15",
+    "category": "Training",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=400&fit=crop",
+    "readTime": 5
+  },
+  {
+    "id": 2,
+    "title": "The Science Behind Strength Training",
+    "slug": "science-strength-training",
+    "excerpt": "Understanding how your muscles grow and adapt to training.",
+    "content": "Strength training works by creating micro-tears in muscle fibers, which your body repairs and builds back stronger. This process is called hypertrophy.",
+    "author": "Mike Thompson",
+    "date": "2024-01-12",
+    "category": "Science",
+    "image": "https://images.unsplash.com/photo-1516959915551-4e2f32936a96?w=600&h=400&fit=crop",
+    "readTime": 8
+  },
+  {
+    "id": 3,
+    "title": "Nutrition Tips for Fitness Goals",
+    "slug": "nutrition-tips-fitness",
+    "excerpt": "Fuel your body right for optimal performance and recovery.",
+    "content": "Your diet plays a crucial role in achieving your fitness goals. Focus on whole foods, adequate protein, and proper hydration to maximize your training results.",
+    "author": "Emma Wilson",
+    "date": "2024-01-10",
+    "category": "Nutrition",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&h=400&fit=crop",
+    "readTime": 6
+  },
+  {
+    "id": 4,
+    "title": "Recovery Strategies for Athletes",
+    "slug": "recovery-strategies-athletes",
+    "excerpt": "Optimize your recovery to improve performance and prevent injuries.",
+    "content": "Recovery is just as important as training. Focus on sleep quality, stretching, and active recovery to get the most from your workouts.",
+    "author": "James Lee",
+    "date": "2024-01-08",
+    "category": "Recovery",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=400&fit=crop",
+    "readTime": 7
+  },
+  {
+    "id": 5,
+    "title": "Getting Started with Yoga",
+    "slug": "getting-started-yoga",
+    "excerpt": "A beginner's guide to starting your yoga practice.",
+    "content": "Yoga is a wonderful practice for flexibility, strength, and mental clarity. Here's everything you need to know to get started.",
+    "author": "Lisa Chen",
+    "date": "2024-01-05",
+    "category": "Yoga",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=400&fit=crop",
+    "readTime": 5
+  }
+]

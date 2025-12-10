@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 29.99,
+    "duration": "month",
+    "description": "Perfect for beginners looking to explore fitness",
+    "features": [
+      "Access to gym facilities during peak hours",
+      "4 group classes per month",
+      "Basic equipment usage",
+      "Member community access"
+    ],
+    "popular": false
+  },
+  {
+    "id": 2,
+    "name": "Premium",
+    "price": 59.99,
+    "duration": "month",
+    "description": "Our most popular plan for serious fitness enthusiasts",
+    "features": [
+      "24/7 gym access",
+      "Unlimited group classes",
+      "Personal training consultation (1 per month)",
+      "Access to all facilities and equipment",
+      "Member community access",
+      "Monthly fitness assessment"
+    ],
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Elite",
+    "price": 99.99,
+    "duration": "month",
+    "description": "Ultimate fitness experience with personalized coaching",
+    "features": [
+      "24/7 gym access",
+      "Unlimited group classes",
+      "4 personal training sessions per month",
+      "Unlimited access to all facilities",
+      "Priority class booking",
+      "Monthly nutrition consultation",
+      "Weekly progress tracking",
+      "VIP member lounge access",
+      "Priority member support"
+    ],
+    "popular": false
+  },
+  {
+    "id": 4,
+    "name": "Annual",
+    "price": 599.99,
+    "duration": "year",
+    "description": "Save 17% with annual commitment",
+    "features": [
+      "24/7 gym access",
+      "Unlimited group classes",
+      "2 personal training sessions per month",
+      "Access to all facilities and equipment",
+      "Monthly fitness assessment",
+      "Priority class booking",
+      "Member community access",
+      "Free guest passes (4 per year)"
+    ],
+    "popular": false
+  }
+]
